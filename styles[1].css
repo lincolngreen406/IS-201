@@ -1,0 +1,266 @@
+/* Lincoln Green - Fitness Page Custom Stylesheet */
+/* styles.css */
+
+/* ============================
+   CSS Variables
+   ============================ */
+:root {
+  --iron: #1a1a1a;
+  --steel: #2c2c2c;
+  --plate: #3d3d3d;
+  --chalk: #f0f0f0;
+  --gold: #f0a500;
+  --red: #c0392b;
+  --white: #ffffff;
+}
+
+/* ============================
+   Body & Background
+   ============================ */
+body {
+  background-color: #111111;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 60px,
+      rgba(255,255,255,0.02) 60px,
+      rgba(255,255,255,0.02) 61px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 60px,
+      rgba(255,255,255,0.02) 60px,
+      rgba(255,255,255,0.02) 61px
+    );
+  color: var(--chalk);
+  font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ============================
+   Typography
+   ============================ */
+h1, h2, h3 {
+  font-family: 'Bebas Neue', 'Impact', 'Arial Black', sans-serif;
+  letter-spacing: 0.08em;
+  color: var(--white);
+  text-transform: uppercase;
+}
+
+p, li {
+  font-family: 'Source Sans Pro', 'Segoe UI', sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #cccccc;
+}
+
+a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+/* ============================
+   Nav Bar
+   ============================ */
+#navbar {
+  background-color: #000000;
+  padding: 14px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 3px solid var(--gold);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+#navbar .nav-brand {
+  font-family: 'Bebas Neue', 'Impact', sans-serif;
+  font-size: 1.5rem;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+#navbar a {
+  color: var(--chalk);
+  margin-left: 20px;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: color 0.2s;
+}
+
+#navbar a:hover {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+/* ============================
+   Hero Section div
+   ============================ */
+#hero {
+  background: linear-gradient(to bottom, #000000cc, #111111),
+              url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1400&q=80') center/cover no-repeat;
+  text-align: center;
+  padding: 100px 20px 80px;
+  border-bottom: 4px solid var(--gold);
+}
+
+#hero h1 {
+  font-size: 4.5rem;
+  color: var(--white);
+  margin-bottom: 0.2rem;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.8);
+}
+
+#hero .tagline {
+  font-size: 1.3rem;
+  color: var(--gold);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-family: 'Oswald', sans-serif;
+}
+
+#hero .hero-btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  background-color: var(--gold);
+  color: #000;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.7rem 2.2rem;
+  border-radius: 4px;
+  letter-spacing: 0.08em;
+  transition: background 0.2s, color 0.2s;
+}
+
+#hero .hero-btn:hover {
+  background-color: var(--white);
+  color: #000;
+  text-decoration: none;
+}
+
+/* ============================
+   Main Content div
+   ============================ */
+#main-content {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+
+/* ============================
+   Section Blocks div
+   ============================ */
+.section-block {
+  background-color: var(--steel);
+  border-left: 5px solid var(--gold);
+  border-radius: 6px;
+  padding: 30px 35px;
+  margin-bottom: 40px;
+}
+
+.section-block h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--gold);
+}
+
+/* ============================
+   Lists
+   ============================ */
+ol {
+  padding-left: 1.5rem;
+}
+
+ol li {
+  margin-bottom: 0.5rem;
+  color: var(--chalk);
+}
+
+ul {
+  list-style: square;
+  padding-left: 1.5rem;
+  margin-top: 0.4rem;
+}
+
+ul li {
+  color: #aaa;
+  margin-bottom: 0.3rem;
+}
+
+/* ============================
+   Image styling
+   ============================ */
+.content-img {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 6px;
+  border: 3px solid var(--plate);
+  display: block;
+  margin: 20px auto;
+}
+
+/* ============================
+   Video embed
+   ============================ */
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 3px solid var(--plate);
+  margin: 20px 0;
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ============================
+   Tableau embed
+   ============================ */
+.tableau-wrapper {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 3px solid var(--plate);
+  margin: 20px 0;
+}
+
+/* ============================
+   Anchor target highlight
+   ============================ */
+:target {
+  scroll-margin-top: 80px;
+}
+
+/* ============================
+   Footer div
+   ============================ */
+#footer {
+  background-color: #000000;
+  border-top: 3px solid var(--gold);
+  text-align: center;
+  padding: 30px 20px;
+  color: #777;
+  font-size: 0.9rem;
+}
+
+#footer a {
+  color: var(--gold);
+}
